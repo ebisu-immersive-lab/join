@@ -1,0 +1,38 @@
+name: 参加リクエスト
+description: 恵比寿イマーシブ研究会のリポジトリ(非公開)に招待してほしい
+title: "参加リクエスト"
+labels: ["参加リクエスト"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        恵比寿イマーシブ研究会のミニゲーム開発に参加するための申し込みです。
+        送ると、山内が確認して GitHub から招待を送ります。招待メールの「Join」を押せば参加できます。
+        **この申し込みは誰でも見られる場所に残ります。** メールアドレスや本名など、出したくないことは書かないでください。
+  - type: input
+    id: name
+    attributes:
+      label: オープンチャットでの名前
+      description: 誰か分かるように。ハンドルネームでOK
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: 参加規約
+      description: 参加すると、中に置いてある参加規約(MEMBERS.md)を守ることになります。ソースを外に出さない、他人の曲やキャラクターを入れない、など
+      options:
+        - label: 参加規約を守ります
+          required: true
+  - type: dropdown
+    id: want
+    attributes:
+      label: やってみたいこと
+      multiple: true
+      options:
+        - HTMLのミニゲームを作る・直す
+        - Vision Pro版を作る(Mac と Xcode がある)
+        - 遊んで感想を言う
+        - コントローラーなどの工作
+    validations:
+      required: false
